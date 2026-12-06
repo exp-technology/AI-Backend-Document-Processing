@@ -1,4 +1,5 @@
-# re-i
+# AI - Doc Processing
+
 - install awal
     - install conda versi 4.9.2 di docker
     - install tmux
